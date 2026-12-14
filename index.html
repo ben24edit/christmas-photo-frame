@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071b45">
+    <meta name="description" content="Add your photo to the Christmas frame from புனித அன்னாள் ஆலயம், பத்தியாவரம்.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Merry Christmas | புனித அன்னாள் ஆலயம், பத்தியாவரம்">
+    <meta property="og:description" content="Open the Christmas photo frame, add your photo, and share it with friends.">
+    <meta property="og:image" content="https://ben24edit.github.io/christmas-photo-frame/poster.png">
+    <meta property="og:image:alt" content="Merry Christmas photo frame from புனித அன்னாள் ஆலயம், பத்தியாவரம்">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Merry Christmas | புனித அன்னாள் ஆலயம், பத்தியாவரம்</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="heading">
+        <p class="eyebrow">புனித அன்னாள் ஆலயம், பத்தியாவரம்</p>
+        <h1>Merry Christmas</h1>
+        <p class="subtitle">Add your photo and share a little Christmas joy.</p>
+      </header>
+
+      <section class="card" aria-label="Christmas photo frame">
+        <div class="frame-wrap">
+          <canvas id="photo-frame" aria-label="Christmas poster with your photo"></canvas>
+          <p id="status" class="status" role="status" aria-live="polite">Choose a photo or open your camera to get started.</p>
+        </div>
+
+        <video id="camera" autoplay playsinline muted hidden></video>
+        <input id="gallery-input" type="file" accept="image/*" hidden>
+
+        <div class="actions">
+          <button id="open-camera" class="button button-primary" type="button">Open Camera</button>
+          <button id="capture-photo" class="button button-secondary" type="button" hidden>Capture Photo</button>
+          <button id="choose-gallery" class="button button-secondary" type="button">Choose from Gallery</button>
+          <button id="save-photo" class="button button-secondary" type="button" disabled>Save Photo</button>
+          <button id="share-link" class="button button-share" type="button">Share with Friends</button>
+        </div>
+        <p class="privacy">Your photo stays on this device. Nothing is uploaded; visitor and photo-use counts are not collected.</p>
+      </section>
+    </main>
+  </body>
+</html>

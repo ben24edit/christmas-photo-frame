@@ -1,2 +1,18 @@
-# christmas-photo-frame
-Christmas photo frame web app for புனித அன்னாள் ஆலயம், பத்தியாவரம்
+# Christmas Photo Frame
+
+A free, mobile-friendly Christmas photo-frame website for புனித அன்னாள் ஆலயம், பத்தியாவரம்.
+
+## Features
+
+- Open the camera or choose an image from a device.
+- Compose and save the photo in the browser.
+- Share the website link; the page includes a Christmas thumbnail for social previews.
+- The selected photo is never uploaded or stored by this website.
+
+## Publish
+
+The GitHub Actions workflow deploys this repository to GitHub Pages whenever changes are pushed to `main`. Enable GitHub Pages with **Build and deployment → GitHub Actions** in the repository settings if it is not enabled automatically.
+
+## Privacy and counts
+
+This static site does not collect photos, visitor counts, or photo-use counts. Counting visits and photo actions across all visitors requires an analytics service or a backend; none is configured, so visitor privacy is preserved.
